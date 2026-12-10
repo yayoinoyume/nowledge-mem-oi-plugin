@@ -223,4 +223,6 @@ integrations.snippet.json    integration metadata
 
 ## License
 
-No license has been selected yet. Do not redistribute until a license is chosen.
+Licensed under the [Apache License, Version 2.0](LICENSE).
+
+Copyright 2026 YAYOI
