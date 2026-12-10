@@ -1,0 +1,21 @@
+{
+  "id": "oi",
+  "name": "oi Plugin",
+  "version": "0.1.1",
+  "directory": "nowledge-mem-oi-plugin",
+  "transport": [
+    "http",
+    "mcp"
+  ],
+  "toolNaming": "nowledge_mem_<action>",
+  "threadSave": "stop_hook_sqlite_http",
+  "autonomy": {
+    "startupContext": "automatic",
+    "recall": "guided",
+    "distill": "guided",
+    "threadCapture": "automatic"
+  },
+  "install": {
+    "command": "python3 nowledge-mem-oi-plugin/scripts/install.py"
+  }
+}

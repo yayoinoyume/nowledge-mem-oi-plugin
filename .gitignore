@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.bak
+.DS_Store
+.pytest_cache/
+.venv/
+sync_state.json
+sync_state.json.lock
