@@ -223,4 +223,6 @@ integrations.snippet.json    集成元数据
 
 ## 许可证
 
-目前尚未选择许可证。在选择许可证之前，请不要分发本仓库。
+本项目使用 [Apache License 2.0](LICENSE) 授权。
+
+Copyright 2026 YAYOI
