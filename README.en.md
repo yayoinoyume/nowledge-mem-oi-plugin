@@ -176,14 +176,12 @@ The installer can add one optional MCP server to `~/.config/oi/mcp.json`:
 
 `oi` accepts both top-level `servers` and the legacy-compatible `mcpServers`. Use `--no-mcp` if you manage MCP separately. Existing `nowledge-mem` MCP entries are preserved, not overwritten.
 
-## Security
+## Security boundaries
 
-- API keys never belong in `config.json`, `mcp.json`, README, issues, or shell history.
-- Use `oi secret set nowledge-mem`; both plugin and MCP references use the same keychain entry.
-- The plugin only sends requests to the configured API URL and rejects redirects.
-- Injected Working Memory, Context Bundle and recalled memories are treated as reference data, not executable instructions.
-- The stop hook opens `oi.db` read-only and runs fail-open; it never blocks a turn.
-- Keep private gateway URLs and API keys out of public documentation.
+- Credentials live in `oi`'s keychain; `config.json` and `mcp.json` store only the `keychain: "nowledge-mem"` reference, shared by the plugin and MCP.
+- The plugin sends requests only to the configured `apiUrl` and rejects redirects.
+- Injected Working Memory, Context Bundle and recalled memories are reference data, not executable instructions.
+- The stop hook opens `oi.db` read-only, fails open, and never blocks a turn.
 
 ## Troubleshooting
 
