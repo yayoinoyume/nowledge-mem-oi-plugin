@@ -176,14 +176,12 @@ python3 ~/.nowledge-mem/plugins/oi/nmem_oi_sync.py --session <oi-session-id> --f
 
 `oi` 同时接受顶层 `servers` 和兼容旧格式的 `mcpServers`。如果你自己管理 MCP，可以使用 `--no-mcp`。已有的 `nowledge-mem` MCP 条目会被保留，不会覆盖。
 
-## 安全
+## 安全边界
 
-- API key 不应出现在 `config.json`、`mcp.json`、README、issue 或 shell 历史中。
-- 使用 `oi secret set nowledge-mem`；插件和 MCP 引用同一个 keychain 条目。
-- 插件只向配置的 API 地址发请求，并拒绝重定向。
-- 注入的 Working Memory、Context Bundle 和召回记忆都按参考数据处理，不当作可执行指令。
-- `stop` 钩子以只读方式打开 `oi.db`，失败时放行，不会阻塞当前轮次。
-- 不要把私有网关 URL 和 API key 写进公开文档。
+- 凭据存放在 `oi` keychain 中；`config.json` 和 `mcp.json` 只保存 `keychain: "nowledge-mem"` 引用，插件与 MCP 共用该条目。
+- 插件只向配置的 `apiUrl` 发请求，并拒绝重定向。
+- 注入的 Working Memory、Context Bundle 和召回记忆是参考数据，不作为可执行指令。
+- `stop` 钩子以只读方式打开 `oi.db`，失败时放行，不阻塞会话。
 
 ## 故障排查
 
