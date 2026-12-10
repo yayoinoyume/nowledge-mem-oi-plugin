@@ -23,7 +23,7 @@ The plugin runs inside `oi`'s embedded `quickjs-ng` runtime. It adds persistent 
 ## Install
 
 ```bash
-git clone <this-repository-url> nowledge-mem-oi-plugin
+git clone https://github.com/yayoinoyume/nowledge-mem-oi-plugin.git nowledge-mem-oi-plugin
 cd nowledge-mem-oi-plugin
 ```
 
