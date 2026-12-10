@@ -224,5 +224,3 @@ integrations.snippet.json    integration metadata
 ## License
 
 Licensed under the [MIT License](LICENSE).
-
-Copyright 2026 YAYOI

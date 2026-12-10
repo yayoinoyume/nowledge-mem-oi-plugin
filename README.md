@@ -224,5 +224,3 @@ integrations.snippet.json    集成元数据
 ## 许可证
 
 本项目使用 [MIT License](LICENSE) 授权。
-
-Copyright 2026 YAYOI
