@@ -223,6 +223,6 @@ integrations.snippet.json    integration metadata
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE).
+Licensed under the [MIT License](LICENSE).
 
 Copyright 2026 YAYOI
